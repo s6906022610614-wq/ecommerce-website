@@ -1,0 +1,244 @@
+/* ล้างค่าเริ่มต้นพื้นฐาน */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #e9ecef;
+}
+
+/* คอนเทนเนอร์หลัก */
+.container {
+    width: 1000px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Clearfix สำหรับจัดการ Float */
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+/* 1. Header */
+header {
+    background-color: #2c3e50;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 14px;
+    color: #bdc3c7;
+}
+
+/* 2. Top Menu */
+nav.top-menu {
+    background-color: #34495e;
+}
+
+nav.top-menu ul {
+    list-style: none;
+}
+
+nav.top-menu li {
+    float: left;
+}
+
+nav.top-menu a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 20px;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+nav.top-menu a:hover, nav.top-menu a.active {
+    background-color: #1abc9c;
+}
+
+/* 3. Side Menu */
+aside.side-menu {
+    float: left;
+    width: 250px;
+    background-color: #e2e8f0;
+    padding: 20px 15px;
+    min-height: 500px;
+}
+
+aside.side-menu h3 {
+    font-size: 16px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #cbd5e1;
+    padding-bottom: 5px;
+}
+
+aside.side-menu ul {
+    list-style: none;
+}
+
+aside.side-menu li {
+    margin-bottom: 8px;
+}
+
+aside.side-menu a {
+    display: block;
+    background-color: #ffffff;
+    color: #333333;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 3px;
+    font-size: 14px;
+    border: 1px solid #cbd5e1;
+    transition: background-color 0.2s;
+}
+
+aside.side-menu a:hover {
+    background-color: #3498db;
+    color: #ffffff;
+}
+
+/* 4. Content Area */
+main.content {
+    float: left;
+    width: 750px;
+    padding: 20px 25px;
+    min-height: 500px;
+}
+
+main.content h2 {
+    font-size: 20px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+main.content p.welcome-text {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-size: 16px;
+    color: #2c3e50;
+    margin: 20px 0 10px 0;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #cccccc;
+}
+
+/* สินค้า / การ์ดสินค้า */
+.product-grid {
+    margin-top: 15px;
+}
+
+.product-card {
+    float: left;
+    width: 215px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    padding: 12px;
+    margin-right: 15px;
+    margin-bottom: 15px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+/* การ์ดตัวสุดท้ายของแต่ละแถวไม่ต้องมี margin-right */
+.product-card:nth-child(3n) {
+    margin-right: 0;
+}
+
+.product-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+
+.product-card h4 {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.product-card .price {
+    color: #e74c3c;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.btn-detail {
+    display: inline-block;
+    background-color: #3498db;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 3px;
+}
+
+.btn-detail:hover {
+    background-color: #2980b9;
+}
+
+/* 5. Footer */
+footer {
+    clear: both;
+    background-color: #2c3e50;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}
+
+/* ตาราง (สำหรับ cart.html และ confirm.html) */
+table.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table.custom-table th, table.custom-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+    font-size: 14px;
+}
+
+table.custom-table th {
+    background-color: #f2f2f2;
+    color: #2c3e50;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.btn-action {
+    display: inline-block;
+    background-color: #2ecc71;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 15px;
+}
+
+.btn-action:hover {
+    background-color: #27ae60;
+}

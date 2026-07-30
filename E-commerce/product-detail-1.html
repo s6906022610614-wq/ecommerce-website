@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>รายละเอียดสินค้า - MyShop</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* CSS เฉพาะจัดหน้า รายละเอียดสินค้า */
+        .detail-img-box { float: left; width: 300px; }
+        .detail-img-box img { width: 100%; border: 1px solid #ddd; }
+        .detail-info-box { float: left; width: 380px; margin-left: 20px; }
+        .detail-info-box h3 { font-size: 22px; color: #2c3e50; margin-bottom: 10px; }
+        .detail-info-box .price { font-size: 20px; color: #e74c3c; font-weight: bold; margin-bottom: 15px; }
+        .detail-info-box p { font-size: 14px; color: #666; line-height: 1.6; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>MyShop Online Store</h1>
+        <p>ร้านค้าออนไลน์ที่มีสินค้าให้คุณเลือกมากมาย</p>
+    </header>
+
+    <nav class="top-menu clearfix">
+        <ul>
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="products.html">สินค้าทั้งหมด</a></li>
+            <li><a href="cart.html">ตะกร้าสินค้า</a></li>
+            <li><a href="confirm.html">ยืนยันการสั่งซื้อ</a></li>
+            <li><a href="#">ติดต่อเรา</a></li>
+        </ul>
+    </nav>
+
+    <div class="main-wrapper clearfix">
+        <aside class="side-menu">
+            <h3>หมวดหมู่สินค้า</h3>
+            <ul>
+                <li><a href="products.html">เสื้อผ้า</a></li>
+                <li><a href="products.html">เสื้อกันหนาว</a></li>
+                <li><a href="products.html">รองเท้า</a></li>
+                <li><a href="products.html">กระเป๋า</a></li>
+                <li><a href="products.html">หมวก</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <h2>รายละเอียดสินค้า</h2>
+            <div class="clearfix" style="margin-top: 20px;">
+                <div class="detail-img-box">
+                    <img src="images/เสื้อยืดคอกลม.webp" alt="เสื้อยืดคอกลม">
+                </div>
+                <div class="detail-info-box">
+                    <h3>เสื้อยืดคอกลม ผ้าคอตตอน 100%</h3>
+                    <p class="price">ราคา 199 บาท</p>
+                    <p><strong>รายละเอียดเพิ่มเติม:</strong><br>
+                    เสื้อยืดคอกลมผลิตจากผ้า Cotton 100% เกรดพรีเมียม สวมใส่สบาย ระบายอากาศได้ดี </p>
+                    <a href="cart.html" class="btn-action">หยิบใส่ตะกร้า</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 MyShop Online Store. จัดทำโดย พชรดนันท์ งามแก้ว.</p>
+    </footer>
+</div>
+
+</body>
+</html>
